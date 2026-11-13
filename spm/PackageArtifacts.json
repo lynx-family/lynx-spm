@@ -1,0 +1,750 @@
+{
+  "artifacts": [
+    {
+      "checksum": "011617c4c995546a087871547ff1a71cf018a9212bb48ed28de1d9db8e66a4c6",
+      "file": "AnimaX-4.3.0-rc.1.xcframework.zip",
+      "pod": "AnimaX",
+      "sha256": "011617c4c995546a087871547ff1a71cf018a9212bb48ed28de1d9db8e66a4c6",
+      "target": "AnimaX",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/AnimaX-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "737e979ca1a3c923e0eacb05a490bd14e4b5d94977f324f10a36a3c8480fcfdd",
+      "file": "BaseDevtool-4.3.0-rc.1.xcframework.zip",
+      "pod": "BaseDevtool",
+      "sha256": "737e979ca1a3c923e0eacb05a490bd14e4b5d94977f324f10a36a3c8480fcfdd",
+      "target": "BaseDevtool",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/BaseDevtool-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "68613852b6b470ada0b231b14436ffad6efb5f4cf1dee18293651cf89c877972",
+      "file": "DebugRouter-4.3.0-rc.1.xcframework.zip",
+      "pod": "DebugRouter",
+      "sha256": "68613852b6b470ada0b231b14436ffad6efb5f4cf1dee18293651cf89c877972",
+      "target": "DebugRouter",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/DebugRouter-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "4cea9563238b3a72006bc5528790313ff2f01525e8beabaf5b06367ec0b6d54a",
+      "file": "Lynx-4.3.0-rc.1.xcframework.zip",
+      "pod": "Lynx",
+      "sha256": "4cea9563238b3a72006bc5528790313ff2f01525e8beabaf5b06367ec0b6d54a",
+      "target": "Lynx",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/Lynx-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "a7d4398de1904cdfb780dacd4b6faa1995b7a2b117352490f2c0e3d7c03ae9f3",
+      "file": "LynxBase-4.3.0-rc.1.xcframework.zip",
+      "pod": "LynxBase",
+      "sha256": "a7d4398de1904cdfb780dacd4b6faa1995b7a2b117352490f2c0e3d7c03ae9f3",
+      "target": "LynxBase",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/LynxBase-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "d68ef90007db64df6360957122fb2c0335454965cf4ddda8373cc6e5d4e21ebc",
+      "file": "LynxDevtool-4.3.0-rc.1.xcframework.zip",
+      "pod": "LynxDevtool",
+      "sha256": "d68ef90007db64df6360957122fb2c0335454965cf4ddda8373cc6e5d4e21ebc",
+      "target": "LynxDevtool",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/LynxDevtool-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "87e118cfae6f7d3bfb6bcfbec2808c3971b93d8279f14d5a02ae31028a63a0b1",
+      "file": "LynxService-4.3.0-rc.1.xcframework.zip",
+      "pod": "LynxService",
+      "sha256": "87e118cfae6f7d3bfb6bcfbec2808c3971b93d8279f14d5a02ae31028a63a0b1",
+      "target": "LynxService",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/LynxService-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "05052f102221d92cbfebe99a207a16df855776db633dbf6fbca9c6ad07019f91",
+      "file": "LynxServiceAPI-4.3.0-rc.1.xcframework.zip",
+      "pod": "LynxServiceAPI",
+      "sha256": "05052f102221d92cbfebe99a207a16df855776db633dbf6fbca9c6ad07019f91",
+      "target": "LynxServiceAPI",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/LynxServiceAPI-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "93b82243bdb4641d1aadf6743d73980b618fa143781ea1ff0e19dfc4d0714a15",
+      "file": "LynxTextra-4.3.0-rc.1.xcframework.zip",
+      "pod": "LynxTextra",
+      "sha256": "93b82243bdb4641d1aadf6743d73980b618fa143781ea1ff0e19dfc4d0714a15",
+      "target": "LynxTextra",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/LynxTextra-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "cd4cef26b126e6c1b754260466c9b9552463d915e910943ca0692e0858b13f75",
+      "file": "MJRefresh-4.3.0-rc.1.xcframework.zip",
+      "pod": "MJRefresh",
+      "sha256": "cd4cef26b126e6c1b754260466c9b9552463d915e910943ca0692e0858b13f75",
+      "target": "MJRefresh",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/MJRefresh-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "beaa272655c1a14cdaf61e2277e535576b4a351bb4080044d053c00162eda135",
+      "file": "PrimJS-4.3.0-rc.1.xcframework.zip",
+      "pod": "PrimJS",
+      "sha256": "beaa272655c1a14cdaf61e2277e535576b4a351bb4080044d053c00162eda135",
+      "target": "PrimJS",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/PrimJS-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "66bd19ca4791092b9671133328b77c0dffe92e58ca543bafde47cd83fe962bfa",
+      "file": "SDWebImage-4.3.0-rc.1.xcframework.zip",
+      "pod": "SDWebImage",
+      "sha256": "66bd19ca4791092b9671133328b77c0dffe92e58ca543bafde47cd83fe962bfa",
+      "target": "SDWebImage",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/SDWebImage-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "357c97ded82136a8d2a8c9e271e24f3e1b2f4e30f1762982e9311f3fe331065d",
+      "file": "SDWebImageWebPCoder-4.3.0-rc.1.xcframework.zip",
+      "pod": "SDWebImageWebPCoder",
+      "sha256": "357c97ded82136a8d2a8c9e271e24f3e1b2f4e30f1762982e9311f3fe331065d",
+      "target": "SDWebImageWebPCoder",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/SDWebImageWebPCoder-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "53537b3fc55998cd9da3a1b305f8c2dd4afbaacc552a38300f2689da0201033a",
+      "file": "SSZipArchive-4.3.0-rc.1.xcframework.zip",
+      "pod": "SSZipArchive",
+      "sha256": "53537b3fc55998cd9da3a1b305f8c2dd4afbaacc552a38300f2689da0201033a",
+      "target": "SSZipArchive",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/SSZipArchive-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "0744515e230bc9c6aa3720b56e93cd4197bbb522b6c1f0763fb403ba5b87a715",
+      "file": "ServalMarkdown-4.3.0-rc.1.xcframework.zip",
+      "pod": "ServalMarkdown",
+      "sha256": "0744515e230bc9c6aa3720b56e93cd4197bbb522b6c1f0763fb403ba5b87a715",
+      "target": "ServalMarkdown",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/ServalMarkdown-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "2faeb1a07db36959e3e7e35418f730acbb85a1e6e448e0df87d1d7e06b239c94",
+      "file": "ServalSVG-4.3.0-rc.1.xcframework.zip",
+      "pod": "ServalSVG",
+      "sha256": "2faeb1a07db36959e3e7e35418f730acbb85a1e6e448e0df87d1d7e06b239c94",
+      "target": "ServalSVG",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/ServalSVG-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "185acbf87075c3ad4d6455a686b89825c596c0e9faf79a7f8eb98222fa3cfda9",
+      "file": "SocketRocket-4.3.0-rc.1.xcframework.zip",
+      "pod": "SocketRocket",
+      "sha256": "185acbf87075c3ad4d6455a686b89825c596c0e9faf79a7f8eb98222fa3cfda9",
+      "target": "SocketRocket",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/SocketRocket-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "754f4d0965237cea5cfdabfd570cf3df581e20723b566d2e82cc2ab7a3c0f6d0",
+      "file": "XElement-4.3.0-rc.1.xcframework.zip",
+      "pod": "XElement",
+      "sha256": "754f4d0965237cea5cfdabfd570cf3df581e20723b566d2e82cc2ab7a3c0f6d0",
+      "target": "XElement",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/XElement-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "ee734eb9f350ca6fabefec2f8b18c2c7e8e484b64f1f3c7fe8a601831ad69518",
+      "file": "libwebp-4.3.0-rc.1.xcframework.zip",
+      "pod": "libwebp",
+      "sha256": "ee734eb9f350ca6fabefec2f8b18c2c7e8e484b64f1f3c7fe8a601831ad69518",
+      "target": "libwebp",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/libwebp-4.3.0-rc.1.xcframework.zip"
+    },
+    {
+      "checksum": "c4308ea8ea5ba2c465bb26c3fb113237cde742e371bd7742881f24594852486d",
+      "file": "skity-4.3.0-rc.1.xcframework.zip",
+      "pod": "skity",
+      "sha256": "c4308ea8ea5ba2c465bb26c3fb113237cde742e371bd7742881f24594852486d",
+      "target": "skity",
+      "url": "https://github.com/lynx-family/lynx/releases/download/4.3.0-rc.1/skity-4.3.0-rc.1.xcframework.zip"
+    }
+  ],
+  "deployment_target": "12.0",
+  "github_repository": "lynx-family/lynx",
+  "products": [
+    {
+      "name": "LynxServiceAPI",
+      "spec": "LynxServiceAPI",
+      "targets": [
+        "LynxServiceAPI"
+      ]
+    },
+    {
+      "name": "LynxServiceAPI-Core",
+      "spec": "LynxServiceAPI/Core",
+      "targets": [
+        "LynxServiceAPI"
+      ]
+    },
+    {
+      "name": "LynxServiceAPI-Native",
+      "spec": "LynxServiceAPI/Native",
+      "targets": [
+        "LynxServiceAPI"
+      ]
+    },
+    {
+      "name": "LynxBase",
+      "spec": "LynxBase",
+      "targets": [
+        "LynxBase",
+        "LynxServiceAPI"
+      ]
+    },
+    {
+      "name": "LynxBase-Framework",
+      "spec": "LynxBase/Framework",
+      "targets": [
+        "LynxBase",
+        "LynxServiceAPI"
+      ]
+    },
+    {
+      "name": "Lynx",
+      "spec": "Lynx",
+      "targets": [
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "Lynx-Air",
+      "spec": "Lynx/Air",
+      "targets": [
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "Lynx-Framework",
+      "spec": "Lynx/Framework",
+      "targets": [
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "Lynx-Gfx",
+      "spec": "Lynx/Gfx",
+      "targets": [
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "Lynx-ReleaseResource",
+      "spec": "Lynx/ReleaseResource",
+      "targets": [
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "BaseDevtool",
+      "spec": "BaseDevtool",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "BaseDevtool-framework",
+      "spec": "BaseDevtool/framework",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "PrimJS"
+      ]
+    },
+    {
+      "name": "LynxDevtool",
+      "spec": "LynxDevtool",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SocketRocket"
+      ]
+    },
+    {
+      "name": "LynxDevtool-Framework",
+      "spec": "LynxDevtool/Framework",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SocketRocket"
+      ]
+    },
+    {
+      "name": "LynxDevtool-Framework-zlib",
+      "spec": "LynxDevtool/Framework/zlib",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SocketRocket"
+      ]
+    },
+    {
+      "name": "LynxDevtool-LynxCore",
+      "spec": "LynxDevtool/LynxCore",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SocketRocket"
+      ]
+    },
+    {
+      "name": "LynxDevtool-LynxRecorder",
+      "spec": "LynxDevtool/LynxRecorder",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SocketRocket"
+      ]
+    },
+    {
+      "name": "LynxService",
+      "spec": "LynxService",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxService",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SDWebImage",
+        "SDWebImageWebPCoder",
+        "SocketRocket",
+        "libwebp"
+      ]
+    },
+    {
+      "name": "LynxService-Devtool",
+      "spec": "LynxService/Devtool",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxService",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SDWebImage",
+        "SDWebImageWebPCoder",
+        "SocketRocket",
+        "libwebp"
+      ]
+    },
+    {
+      "name": "LynxService-Http",
+      "spec": "LynxService/Http",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxService",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SDWebImage",
+        "SDWebImageWebPCoder",
+        "SocketRocket",
+        "libwebp"
+      ]
+    },
+    {
+      "name": "LynxService-Image",
+      "spec": "LynxService/Image",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxService",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SDWebImage",
+        "SDWebImageWebPCoder",
+        "SocketRocket",
+        "libwebp"
+      ]
+    },
+    {
+      "name": "LynxService-Log",
+      "spec": "LynxService/Log",
+      "targets": [
+        "BaseDevtool",
+        "DebugRouter",
+        "Lynx",
+        "LynxBase",
+        "LynxDevtool",
+        "LynxService",
+        "LynxServiceAPI",
+        "PrimJS",
+        "SDWebImage",
+        "SDWebImageWebPCoder",
+        "SocketRocket",
+        "libwebp"
+      ]
+    },
+    {
+      "name": "XElement",
+      "spec": "XElement",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-AnimaX",
+      "spec": "XElement/AnimaX",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-AnimaX-Common",
+      "spec": "XElement/AnimaX/Common",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-AnimaX-SkityBackend",
+      "spec": "XElement/AnimaX/SkityBackend",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Behavior",
+      "spec": "XElement/Behavior",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-BlurView",
+      "spec": "XElement/BlurView",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Input",
+      "spec": "XElement/Input",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Markdown",
+      "spec": "XElement/Markdown",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Overlay",
+      "spec": "XElement/Overlay",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Refresh",
+      "spec": "XElement/Refresh",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-SVG",
+      "spec": "XElement/SVG",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-ScrollCoordinator",
+      "spec": "XElement/ScrollCoordinator",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-Video",
+      "spec": "XElement/Video",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-ViewPager",
+      "spec": "XElement/ViewPager",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    },
+    {
+      "name": "XElement-WebView",
+      "spec": "XElement/WebView",
+      "targets": [
+        "AnimaX",
+        "Lynx",
+        "LynxBase",
+        "LynxServiceAPI",
+        "LynxTextra",
+        "MJRefresh",
+        "PrimJS",
+        "SSZipArchive",
+        "ServalMarkdown",
+        "ServalSVG",
+        "XElement",
+        "skity"
+      ]
+    }
+  ],
+  "resources": [
+    "LynxBaseDevToolResources.bundle",
+    "LynxDebugResources.bundle",
+    "LynxResources.bundle",
+    "MJRefresh.Privacy.bundle",
+    "MJRefresh.bundle"
+  ],
+  "schema_version": 1,
+  "source_repository": "lynx-family/lynx",
+  "source_revision": "72403dd067af72ac121c198bc7d351f18df50dd3",
+  "system_frameworks": [
+    "AVFoundation",
+    "Accelerate",
+    "AudioToolbox",
+    "CoreGraphics",
+    "CoreImage",
+    "CoreMedia",
+    "CoreTelephony",
+    "CoreText",
+    "IOKit",
+    "ImageIO",
+    "JavaScriptCore",
+    "MapKit",
+    "NaturalLanguage",
+    "Network",
+    "QuartzCore",
+    "Security",
+    "SystemConfiguration",
+    "UIKit",
+    "VideoToolbox",
+    "WebKit"
+  ],
+  "system_libraries": [
+    "c++",
+    "iconv",
+    "icucore",
+    "stdc++",
+    "z"
+  ],
+  "version": "4.3.0-rc.1",
+  "weak_frameworks": []
+}
